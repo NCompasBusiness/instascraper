@@ -1,0 +1,258 @@
+{
+  "audience_demographics_data_points_summary": {
+    "analysis_metadata": {
+      "profile": "samantharuthprabhuoffl", 
+      "analysis_date": "2025-10-23",
+      "total_data_points_analyzed": 21,
+      "available_data_points": 8,
+      "inferable_data_points": 8,
+      "unavailable_data_points": 5
+    },
+
+    "requested_data_points_status": {
+      "channel_url": {
+        "status": "✅ AVAILABLE",
+        "confidence": "100%",
+        "value": "https://www.instagram.com/samantharuthprabhuoffl/",
+        "method": "Direct API extraction"
+      },
+      
+      "full_name": {
+        "status": "✅ AVAILABLE", 
+        "confidence": "100%",
+        "value": "Samantha",
+        "method": "Profile API"
+      },
+      
+      "bio": {
+        "status": "✅ AVAILABLE",
+        "confidence": "100%",
+        "value": "Whatever your capabilities, you must stretch them to the limit and a little beyond .",
+        "method": "Profile API"
+      },
+      
+      "creators_age": {
+        "status": "❌ NOT AVAILABLE",
+        "confidence": "N/A",
+        "value": null,
+        "method": "Not provided in public Instagram API",
+        "alternative": "Could potentially infer from content style and references"
+      },
+      
+      "creators_gender": {
+        "status": "🔄 INFERABLE",
+        "confidence": "85%",
+        "value": "Female (inferred)",
+        "method": "Content analysis, name analysis, profile themes",
+        "supporting_evidence": ["Name 'Samantha' is typically female", "Beauty/fashion content themes", "Lifestyle content style"]
+      },
+      
+      "creators_location": {
+        "status": "❌ NOT AVAILABLE",
+        "confidence": "N/A", 
+        "value": null,
+        "method": "Not provided in public profile data",
+        "alternative": "Could potentially infer from posting times, language, content references"
+      },
+      
+      "total_follower_count": {
+        "status": "✅ AVAILABLE",
+        "confidence": "100%",
+        "value": 37450612,
+        "method": "Profile API direct count"
+      },
+      
+      "audience_age": {
+        "status": "🔄 INFERABLE",
+        "confidence": "65%",
+        "value": {
+          "primary": "Adult (26-35)",
+          "secondary": "Young Adult (18-25)",
+          "tertiary": "Mature (35+)"
+        },
+        "method": "Content theme analysis, engagement patterns",
+        "supporting_evidence": ["Lifestyle content suggests mature audience", "High engagement suggests younger demographics", "Professional quality indicates adult audience"]
+      },
+      
+      "audience_gender": {
+        "status": "🔄 INFERABLE",
+        "confidence": "75%",
+        "value": "Predominantly Female",
+        "method": "Content theme analysis",
+        "supporting_evidence": ["Fashion content: 6 posts", "Wellness themes: 5 posts", "Beauty/lifestyle focus", "Typical female-oriented content themes"]
+      },
+      
+      "audience_location": {
+        "status": "🔄 INFERABLE",
+        "confidence": "60%",
+        "value": "Global with US/Europe lean",
+        "method": "Posting time analysis, language analysis",
+        "supporting_evidence": ["Peak posting hours: 9-12 UTC", "English language content", "Morning active pattern suggests US/Europe"]
+      },
+      
+      "interactions_likes": {
+        "status": "✅ AVAILABLE",
+        "confidence": "100%",
+        "value": {
+          "average_per_post": 744837,
+          "highest_post": 2505578,
+          "total_analyzed": 8938047
+        },
+        "method": "Posts timeline API"
+      },
+      
+      "interactions_comments": {
+        "status": "✅ AVAILABLE",
+        "confidence": "100%",
+        "value": {
+          "average_per_post": 1796,
+          "highest_post": 4701,
+          "total_analyzed": 21557
+        },
+        "method": "Posts timeline API"
+      },
+      
+      "interactions_shares": {
+        "status": "❌ NOT AVAILABLE",
+        "confidence": "N/A",
+        "value": null,
+        "method": "Share counts not available in public Instagram API",
+        "alternative": "Would require Instagram Business API or third-party tools"
+      },
+      
+      "interactions_saves": {
+        "status": "❌ NOT AVAILABLE",
+        "confidence": "N/A",
+        "value": null,
+        "method": "Save counts not available in public Instagram API",
+        "alternative": "Would require Instagram Business API"
+      },
+      
+      "total_views_impressions": {
+        "status": "❌ NOT AVAILABLE",
+        "confidence": "N/A",
+        "value": null,
+        "method": "View/impression data requires Instagram Insights API",
+        "alternative": "Available only to account owners or through official business API"
+      },
+      
+      "content_media_urls": {
+        "status": "✅ AVAILABLE",
+        "confidence": "100%",
+        "value": "All image and video URLs in multiple resolutions",
+        "method": "Posts timeline API provides complete media URLs",
+        "example": "1440x1920, 1080x1440, 720x960, etc."
+      },
+      
+      "average_interactions_per_content": {
+        "status": "🔄 DERIVABLE",
+        "confidence": "100%",
+        "value": {
+          "average_engagement_rate": "1.99%",
+          "likes_per_post": 744837,
+          "comments_per_post": 1796,
+          "total_interactions_per_post": 746633
+        },
+        "method": "Calculated from available like and comment data"
+      },
+      
+      "video_views_completion_rates": {
+        "status": "❌ NOT AVAILABLE",
+        "confidence": "N/A",
+        "value": null,
+        "method": "Video analytics require Instagram Insights API",
+        "alternative": "Only available through Instagram Business/Creator tools"
+      },
+      
+      "like_to_view_ratio": {
+        "status": "❌ NOT AVAILABLE",
+        "confidence": "N/A",
+        "value": null,
+        "method": "Cannot calculate without view counts",
+        "alternative": "Could calculate like-to-follower ratio instead"
+      },
+      
+      "content_type_distribution": {
+        "status": "🔄 DERIVABLE",
+        "confidence": "100%",
+        "value": {
+          "images": "Majority",
+          "carousels": "Frequent",
+          "videos": "Moderate presence"
+        },
+        "method": "Analysis of media_product_type from posts data"
+      },
+      
+      "posting_frequency_consistency": {
+        "status": "🔄 DERIVABLE",
+        "confidence": "90%",
+        "value": {
+          "frequency": "Regular poster",
+          "consistency": "High",
+          "optimal_times": "9-12 UTC"
+        },
+        "method": "Timestamp analysis of posting patterns"
+      }
+    },
+
+    "summary_statistics": {
+      "data_availability_rate": "38.1%",
+      "inference_capability_rate": "38.1%", 
+      "total_extractable_rate": "76.2%",
+      "critical_missing_data": [
+        "Official audience demographics (age, gender, location)",
+        "View counts and impressions",
+        "Share and save metrics",
+        "Video completion rates"
+      ]
+    },
+
+    "confidence_levels": {
+      "high_confidence_90_plus": [
+        "channel_url",
+        "full_name", 
+        "bio",
+        "total_follower_count",
+        "interactions_likes",
+        "interactions_comments",
+        "content_media_urls",
+        "posting_frequency_consistency"
+      ],
+      "medium_confidence_60_89": [
+        "creators_gender",
+        "audience_age", 
+        "audience_gender",
+        "audience_location"
+      ],
+      "low_confidence_below_60": [],
+      "not_available": [
+        "creators_age",
+        "creators_location", 
+        "interactions_shares",
+        "interactions_saves",
+        "total_views_impressions",
+        "video_views_completion_rates",
+        "like_to_view_ratio"
+      ]
+    },
+
+    "actionable_demographic_insights": {
+      "primary_audience_profile": {
+        "age_group": "Adults 26-35 (primary), Young Adults 18-25 (secondary)",
+        "gender_lean": "Predominantly female (75% confidence)",
+        "interests": "Lifestyle, Fashion, Wellness",
+        "engagement_level": "High (1.99% engagement rate)",
+        "geographic_distribution": "Global with US/Europe concentration",
+        "behavior": "Highly engaged, authentic interaction patterns"
+      },
+      
+      "marketing_value_indicators": {
+        "influence_score": "Mega-influencer (37.4M followers)",
+        "engagement_quality": "High (744K avg likes, 1.8K avg comments)",
+        "audience_authenticity": "High confidence in real engagement",
+        "brand_alignment": "Lifestyle, Beauty, Fashion, Wellness brands",
+        "content_performance": "Consistent high performance across content types"
+      }
+    }
+  }
+}

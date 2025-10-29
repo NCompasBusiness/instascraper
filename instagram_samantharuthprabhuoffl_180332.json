@@ -1,0 +1,50 @@
+{
+  "username": "samantharuthprabhuoffl",
+  "profile_data": {
+    "username": "N/A",
+    "full_name": "N/A",
+    "biography": "",
+    "followers_count": 0,
+    "following_count": 0,
+    "posts_count": 0,
+    "profile_pic_url": "",
+    "is_private": false,
+    "is_verified": false,
+    "recent_media": [],
+    "extraction_source": [
+      "user_timeline",
+      "user_timeline_alt",
+      "user_discovery"
+    ]
+  },
+  "media_data": {},
+  "raw_responses": {
+    "user_timeline": {
+      "errors": [
+        {
+          "message": "execution error",
+          "severity": "CRITICAL"
+        }
+      ],
+      "status": "ok"
+    },
+    "user_timeline_alt": {
+      "errors": [
+        {
+          "message": "execution error",
+          "severity": "CRITICAL"
+        }
+      ],
+      "status": "ok"
+    },
+    "user_discovery": {
+      "errors": [
+        {
+          "message": "execution error",
+          "severity": "CRITICAL"
+        }
+      ],
+      "status": "ok"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "profile_info": {
+    "username": "samantharuthprabhuoffl",
+    "full_name": "Samantha",
+    "channel_url": "https://www.instagram.com/samantharuthprabhuoffl/",
+    "analysis_date": "2025-10-28"
+  },
+  "audience_metrics": {
+    "follower_count": 37450612,
+    "avg_likes": 796134,
+    "avg_comments": 1815,
+    "engagement_rate": "2.13%",
+    "performance_level": "Good"
+  },
+  "audience_demographics": {
+    "age_primary": "Adult 26-35",
+    "age_secondary": "Mature Adult 36-50",
+    "gender_distribution": "75% female-leaning",
+    "location": "Global with US/Europe concentration",
+    "content_themes": [
+      "lifestyle",
+      "fashion",
+      "beauty"
+    ]
+  },
+  "creator_profile": {
+    "gender": "Female",
+    "bio_elements": [
+      "Indian actress",
+      "Film industry professional",
+      "Fan engagement focused"
+    ],
+    "posting_frequency": "Regular poster (few times per week)"
+  },
+  "data_availability": {
+    "available_fields": 8,
+    "inferable_fields": 8,
+    "unavailable_fields": 5,
+    "total_coverage": "76.2%"
+  },
+  "limitations": [
+    "View counts not available in public API",
+    "Share and save counts require Business API",
+    "Exact creator demographics require Business API",
+    "Video completion rates require Business API"
+  ]
+}

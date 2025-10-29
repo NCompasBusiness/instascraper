@@ -1,0 +1,293 @@
+{
+  "analysis_timestamp": "2025-10-23T19:41:18.960528",
+  "profile_username": "unknown",
+  "engagement_patterns": {
+    "like_counts": [
+      2093850,
+      998502,
+      98027,
+      2505578,
+      46096,
+      275593,
+      58071,
+      1119884,
+      96523,
+      723390,
+      795210,
+      127315
+    ],
+    "comment_counts": [
+      4701,
+      1608,
+      358,
+      4329,
+      264,
+      781,
+      90,
+      2853,
+      230,
+      1814,
+      3984,
+      545
+    ],
+    "engagement_rates": [
+      209855100.0,
+      100011000.0,
+      9838500.0,
+      250990700.0,
+      4636000.0,
+      27637400.0,
+      5816100.0,
+      112273700.0,
+      9675300.0,
+      72520400.0,
+      79919400.0,
+      12786000.0
+    ],
+    "high_engagement_posts": [
+      {
+        "post_id": "3747675105385400639",
+        "engagement_rate": 209855100.0,
+        "caption": "Filled with gratitude ✨"
+      },
+      {
+        "post_id": "3746727532184877272",
+        "engagement_rate": 100011000.0,
+        "caption": "✨ Light of Joy 2025 ✨\nWhat a beautiful evening it was, one filled with laughter, gratitude, and toge"
+      },
+      {
+        "post_id": "3744695939807264967",
+        "engagement_rate": 9838500.0,
+        "caption": "Somewhere along the way, we forgot the simplest rituals that once kept us grounded.\n\nAbhyanga — oili"
+      },
+      {
+        "post_id": "3741643001891513338",
+        "engagement_rate": 250990700.0,
+        "caption": "All that I think, say, do, and aim for should honor my highest self.\nThat’s what came to me during m"
+      },
+      {
+        "post_id": "3738825779053129487",
+        "engagement_rate": 4636000.0,
+        "caption": "This week on @take20health we return to the roots of wellness — a 5000-year-old science that’s more "
+      },
+      {
+        "post_id": "3735955267305689453",
+        "engagement_rate": 27637400.0,
+        "caption": "The shimmer of lanterns, the bloom of flowers, the sparkle of festive nights, every corner whispers "
+      },
+      {
+        "post_id": "3734497515752942054",
+        "engagement_rate": 5816100.0,
+        "caption": "Chennai’s biggest pickleball fest is here, with INDIA’s largest prize pool 😎 \n\nCHENNAI OPEN vera lev"
+      },
+      {
+        "post_id": "3734485443673140600",
+        "engagement_rate": 112273700.0,
+        "caption": "An evening to remember—immersed in art, history, and the brilliance of some of the most breathtaking"
+      },
+      {
+        "post_id": "3733830287936255235",
+        "engagement_rate": 9675300.0,
+        "caption": "Early Years Shape Lifetimes.\nAnd now, you can play a part in shaping them!\n\nIf you've dreamed of wor"
+      },
+      {
+        "post_id": "3731588513658329516",
+        "engagement_rate": 72520400.0,
+        "caption": "About last night \n@streamingacademy.in 🖤\n#CitadelHoneyBunny \n\nHair: @dakshhnidhi\nMake-Up: @avnirambh"
+      },
+      {
+        "post_id": "3731510009281409518",
+        "engagement_rate": 79919400.0,
+        "caption": "@avnirambhia and I were having a conversation yesterday and it got me thinking… \n\n(it’s a long read "
+      },
+      {
+        "post_id": "3730824211855482646",
+        "engagement_rate": 12786000.0,
+        "caption": "After 5 years of delivering excellence at the @ekamearlylearning in Hyderabad, we’re excited to take"
+      }
+    ],
+    "content_types": {
+      "carousel": 6,
+      "video": 6
+    },
+    "posting_times": [
+      {
+        "hour": 16,
+        "day_of_week": 0,
+        "timestamp": 1760977708
+      },
+      {
+        "hour": 9,
+        "day_of_week": 6,
+        "timestamp": 1760864748
+      },
+      {
+        "hour": 13,
+        "day_of_week": 3,
+        "timestamp": 1760622564
+      },
+      {
+        "hour": 8,
+        "day_of_week": 6,
+        "timestamp": 1760258625
+      },
+      {
+        "hour": 11,
+        "day_of_week": 2,
+        "timestamp": 1759923139
+      },
+      {
+        "hour": 12,
+        "day_of_week": 5,
+        "timestamp": 1759581005
+      },
+      {
+        "hour": 12,
+        "day_of_week": 3,
+        "timestamp": 1759406941
+      },
+      {
+        "hour": 11,
+        "day_of_week": 3,
+        "timestamp": 1759405378
+      },
+      {
+        "hour": 14,
+        "day_of_week": 2,
+        "timestamp": 1759327567
+      },
+      {
+        "hour": 11,
+        "day_of_week": 6,
+        "timestamp": 1759060037
+      },
+      {
+        "hour": 9,
+        "day_of_week": 6,
+        "timestamp": 1759050692
+      },
+      {
+        "hour": 10,
+        "day_of_week": 5,
+        "timestamp": 1758969147
+      }
+    ],
+    "caption_lengths": [
+      23,
+      2065,
+      1259,
+      160,
+      472,
+      378,
+      246,
+      424,
+      421,
+      264,
+      1361,
+      371
+    ],
+    "avg_likes": 744836.5833333334,
+    "median_likes": 499491.5,
+    "avg_comments": 1796.4166666666667,
+    "median_comments": 1194.5,
+    "avg_engagement_rate": 74663300.0
+  },
+  "content_analysis": {
+    "fitness": 2,
+    "food": 4,
+    "lifestyle": 9,
+    "fashion": 6,
+    "wellness": 5,
+    "beauty": 1
+  },
+  "temporal_patterns": {
+    "posting_hours": {
+      "16": 1,
+      "9": 2,
+      "13": 1,
+      "8": 1,
+      "11": 3,
+      "12": 2,
+      "14": 1,
+      "10": 1
+    },
+    "posting_days": {
+      "0": 1,
+      "6": 4,
+      "3": 3,
+      "2": 2,
+      "5": 2
+    },
+    "posting_frequency": {
+      "avg_days_between_posts": 1.6363636363636365,
+      "median_days_between_posts": 2,
+      "posting_consistency": "high"
+    },
+    "peak_times": [
+      [
+        11,
+        3
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "audience_timezone_hints": [
+      "Morning active (possibly US/Europe)",
+      "Afternoon active (possibly Asia/Europe)"
+    ]
+  },
+  "demographic_indicators": {
+    "age_indicators": {
+      "young_adult": 1,
+      "adult": 3,
+      "mature": 1
+    },
+    "gender_indicators": {
+      "female_leaning": 3,
+      "male_leaning": 0,
+      "neutral": 0
+    },
+    "interest_indicators": {
+      "lifestyle": 9,
+      "fashion": 6,
+      "wellness": 5,
+      "food": 4,
+      "fitness": 2
+    },
+    "geographic_indicators": [
+      "Morning active (possibly US/Europe)",
+      "Afternoon active (possibly Asia/Europe)"
+    ],
+    "behavior_indicators": {
+      "high_engagement_audience": true,
+      "active_commenters": true,
+      "consistent_posting_response": true
+    },
+    "confidence_scores": {
+      "age_confidence": 0.5,
+      "interest_confidence": 1.0,
+      "behavior_confidence": 1.0
+    }
+  },
+  "estimated_demographics": {
+    "likely_primary_age_group": "adult",
+    "age_confidence": 0.5,
+    "likely_gender_lean": "female_leaning",
+    "primary_interests": [
+      "lifestyle",
+      "fashion",
+      "wellness"
+    ],
+    "geographic_hints": [
+      "Morning active (possibly US/Europe)",
+      "Afternoon active (possibly Asia/Europe)"
+    ],
+    "audience_engagement_level": "high"
+  }
+}

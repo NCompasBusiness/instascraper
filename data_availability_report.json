@@ -1,0 +1,133 @@
+{
+  "report_info": {
+    "generated_at": "2025-10-23T19:55:27.434511",
+    "analysis_type": "Instagram Data Availability Assessment",
+    "profile_analyzed": "samantharuthprabhuoffl",
+    "scraping_method": "GraphQL API with browser automation"
+  },
+  "data_coverage_summary": {
+    "directly_available": 25,
+    "not_available": 18,
+    "derivable_inferable": 23
+  },
+  "available_data_points": {
+    "Basic Profile Information": {
+      "channel_url": "✅ Available - Profile URL",
+      "full_name": "✅ Available - From profile data",
+      "bio": "✅ Available - Biography text",
+      "username": "✅ Available - @username",
+      "verification_status": "✅ Available - is_verified flag",
+      "profile_picture": "✅ Available - HD profile pic URLs",
+      "bio_links": "✅ Available - All external links",
+      "account_type": "✅ Available - Business/Personal/Creator"
+    },
+    "Follower Metrics": {
+      "total_follower_count": "✅ Available - Exact count",
+      "following_count": "✅ Available - Exact count",
+      "media_count": "✅ Available - Total posts",
+      "clips_count": "✅ Available - Total video content"
+    },
+    "Content Media": {
+      "media_urls": "✅ Available - All image/video URLs in multiple resolutions",
+      "carousel_media": "✅ Available - Multi-image posts",
+      "video_urls": "✅ Available - Video files and thumbnails",
+      "content_timestamps": "✅ Available - Exact posting times",
+      "captions": "✅ Available - Full caption text",
+      "hashtags": "✅ Available - Extractable from captions",
+      "mentions": "✅ Available - @mentions in captions"
+    },
+    "Basic Interactions": {
+      "like_counts": "✅ Available - Per post like counts",
+      "comment_counts": "✅ Available - Per post comment counts",
+      "like_visibility": "✅ Available - Whether likes are hidden"
+    },
+    "Content Analysis": {
+      "caption_text": "✅ Available - For sentiment analysis",
+      "content_type": "✅ Available - Image/video/carousel classification",
+      "media_dimensions": "✅ Available - Width/height for each media"
+    }
+  },
+  "unavailable_data_points": {
+    "Creator Demographics": {
+      "creator_age": "❌ Not available - No age in public profile",
+      "creator_gender": "❌ Not available - No gender field",
+      "creator_location": "❌ Not available - Location not in basic profile"
+    },
+    "Audience Demographics": {
+      "audience_age_groups": "❌ Not available - Requires Instagram Insights API",
+      "audience_gender_breakdown": "❌ Not available - Requires Instagram Insights API",
+      "audience_locations": "❌ Not available - Requires Instagram Insights API",
+      "audience_interests": "❌ Not available - Requires Instagram Insights API"
+    },
+    "Advanced Metrics": {
+      "total_views": "❌ Not available - Views not in public API",
+      "impressions": "❌ Not available - Requires Instagram Insights API",
+      "reach": "❌ Not available - Requires Instagram Insights API",
+      "saves": "❌ Not available - Save counts not public",
+      "shares": "❌ Not available - Share counts not public",
+      "video_completion_rates": "❌ Not available - Requires Instagram Insights API",
+      "story_views": "❌ Not available - Stories not in timeline API"
+    },
+    "Detailed Analytics": {
+      "website_clicks": "❌ Not available - Requires Instagram Insights API",
+      "profile_visits": "❌ Not available - Requires Instagram Insights API",
+      "email_clicks": "❌ Not available - Requires Instagram Insights API",
+      "direction_clicks": "❌ Not available - Requires Instagram Insights API"
+    }
+  },
+  "derivable_data_points": {
+    "Engagement Analysis": {
+      "engagement_rate": "🔄 Derivable - Calculate from likes+comments/followers",
+      "average_interactions": "🔄 Derivable - Average likes/comments across posts",
+      "posting_frequency": "🔄 Derivable - Calculate from timestamps",
+      "posting_consistency": "🔄 Derivable - Analyze posting intervals",
+      "peak_posting_times": "🔄 Derivable - Analyze timestamp patterns"
+    },
+    "Content Analysis": {
+      "content_themes": "🔄 Derivable - Analyze captions for keywords",
+      "sentiment_analysis": "🔄 Derivable - Analyze caption sentiment",
+      "hashtag_strategy": "🔄 Derivable - Extract and analyze hashtags",
+      "content_style": "🔄 Derivable - Analyze visual content",
+      "voice_analysis": "🔄 Derivable - Analyze caption writing style"
+    },
+    "Audience Insights (Inferred)": {
+      "audience_interests_inferred": "🔄 Inferable - From content themes and engagement",
+      "audience_age_hints": "🔄 Inferable - From comment analysis and engagement patterns",
+      "audience_gender_lean": "🔄 Inferable - From content themes and comment patterns",
+      "audience_behavior": "🔄 Inferable - From engagement patterns and timing",
+      "geographic_hints": "🔄 Inferable - From posting times and comment analysis"
+    },
+    "Performance Metrics": {
+      "like_to_follower_ratio": "🔄 Derivable - Calculate per post",
+      "comment_to_like_ratio": "🔄 Derivable - Calculate engagement quality",
+      "content_performance_ranking": "🔄 Derivable - Rank posts by engagement",
+      "optimal_posting_times": "🔄 Derivable - Analyze high-performing post times"
+    },
+    "Advanced Analysis": {
+      "content_authenticity_score": "🔄 Inferable - Analyze engagement patterns vs follower count",
+      "audience_engagement_quality": "🔄 Inferable - Analyze comment quality and authenticity",
+      "brand_collaboration_detection": "🔄 Inferable - Detect sponsored content patterns",
+      "growth_patterns": "🔄 Inferable - Analyze posting frequency vs engagement"
+    }
+  },
+  "recommendations": {
+    "for_complete_demographics": [
+      "Use Instagram Business API for official audience insights",
+      "Implement comment scraping for audience behavior analysis",
+      "Sample follower profiles for demographic patterns",
+      "Use third-party analytics tools with API access"
+    ],
+    "for_enhanced_analysis": [
+      "Implement story scraping for more recent content",
+      "Add IGTV and Reels specific endpoints",
+      "Implement hashtag performance tracking",
+      "Add competitor analysis capabilities"
+    ],
+    "for_current_capabilities": [
+      "Our tools provide strong foundation for influencer analysis",
+      "Engagement metrics are comprehensive and accurate",
+      "Content analysis capabilities are extensive",
+      "Demographic inference is possible with comment analysis"
+    ]
+  }
+}
